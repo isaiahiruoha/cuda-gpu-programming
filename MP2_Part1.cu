@@ -1,4 +1,4 @@
-// Isaiah Iruoha 20346489 
+// Isaiah Iruoha
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>

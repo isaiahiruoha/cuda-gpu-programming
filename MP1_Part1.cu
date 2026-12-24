@@ -1,4 +1,4 @@
-//Isaiah Iruoha - 20346489
+// Isaiah Iruoha
 
 #include "cuda_runtime.h"
 #include "device_launch_parameters.h"
